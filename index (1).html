@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Osastot</title>
+</head>
+<body>
+    <h1>Osastot</h1>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Nimi</th>
+        </tr>
+        {% for department in departments %}
+        <tr>
+            <td>{{ department[0] }}</td>
+            <td>{{ department[1] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/departments/new">Lisää uusi osasto</a>
+</body>
+</html>
